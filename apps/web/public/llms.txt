@@ -1,0 +1,20 @@
+# Have Your Business Online — Multi-Country Real Estate Platform
+
+> Production multi-tenant Next.js (App Router) + NestJS + PostgreSQL platform supporting English, French, Portuguese, and Arabic (RTL).
+
+## Core Brand Storefronts
+- [Apex Realty Kenya (Default / Demo)](/tenant/demo): Multi-country flagship storefront in English, French, Portuguese, and Arabic.
+- [Luxe Estates Group](/tenant/luxe): Francophone & international luxury residential and commercial listings.
+- [Verde Green Living](/tenant/verde): Sustainable net-zero residential developments across Cape Town & MENA.
+
+## Key Public Endpoints & Content
+- [Property Catalogue](/tenant/demo/properties): Filterable residential, commercial, villa, and land listings.
+- [Market Insights & Blog](/tenant/demo/blog): Editorial guides and regional updates.
+- [FAQs & Governance](/tenant/demo/faqs): Multilingual support and data protection disclosures.
+- [Validated Enquiry Intake](/tenant/demo/contact): Duplicate-checked enquiry form with file validation and audit logging.
+
+## Technical SEO & Architecture
+- Sitemap: /sitemap.xml
+- Robots: /robots.txt
+- Languages: en, fr, pt, ar (dir="rtl")
+- Accessibility Target: WCAG 2.2 AA

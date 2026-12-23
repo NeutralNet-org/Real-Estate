@@ -1,0 +1,7 @@
+old_url,new_url,http_status,locale,priority,verified
+/wp-content/listings,/tenant/demo/properties,301,en,high,true
+/old-properties/sunset-villa,/tenant/demo/properties,301,en,high,true
+/category/market-updates,/tenant/demo/blog,301,en,medium,true
+/contact-us,/tenant/demo/contact,301,en,high,true
+/fr/proprietes,/tenant/luxe/properties?lang=fr,301,fr,high,planned
+/ar/عقارات,/tenant/verde/properties?lang=ar,301,ar,high,planned
