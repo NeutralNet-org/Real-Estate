@@ -27,6 +27,10 @@ test.describe('Multi-Country Real Estate Platform QA & SEO Suite', () => {
 
   test('Enquiry form enforces client-side validation and consent', async ({ page }) => {
     await page.goto('/tenant/demo/contact');
+    const consentBanner = page.getByRole('complementary', { name: /Cookie and Analytics Consent/i });
+    await consentBanner.getByRole('button', { name: /Accept Analytics/i }).click();
+    await expect(consentBanner).toBeHidden();
+
     const formAlert = page.locator('main [role="alert"]');
     await page.getByRole('button', { name: /Submit Enquiry/i }).click();
     await expect(formAlert).toBeVisible();

@@ -65,7 +65,7 @@ export default function ConsentAnalytics({ locale = 'en' }: { locale?: Supported
   return (
     <aside
       aria-label="Cookie and Analytics Consent"
-      className="fixed bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-50 rounded-2xl border border-slate-700 bg-slate-950/95 text-white p-5 shadow-2xl backdrop-blur-md"
+      className="fixed bottom-2 left-2 right-2 sm:bottom-4 sm:left-4 sm:right-4 md:left-6 md:right-auto md:max-w-md z-50 rounded-2xl border border-slate-700 bg-slate-950/95 text-white p-3.5 sm:p-5 shadow-2xl backdrop-blur-md"
     >
       <div className="flex items-start gap-3">
         <ShieldCheck className="h-5 w-5 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
