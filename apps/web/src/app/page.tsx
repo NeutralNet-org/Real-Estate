@@ -13,7 +13,7 @@ export default function HomePage() {
               <Building2 className="h-5 w-5 text-white" aria-hidden="true" />
             </div>
             <span className="font-bold text-lg tracking-tight">
-              Have Your Business Online™ <span className="text-blue-600 font-medium">Real Estate</span>
+              Apex Homes™ <span className="text-blue-600 font-medium">Real Estate</span>
             </span>
           </Link>
 
@@ -43,7 +43,7 @@ export default function HomePage() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/15 bg-white/5 text-xs font-semibold text-blue-300">
               <Globe2 className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Multi-Country Platform · EN / FR / PT / العربية (RTL)</span>
+              <span>Multi-Country Platform · EN/ العربية (RTL)</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white">
@@ -54,7 +54,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-lg text-slate-300 max-w-xl leading-relaxed">
-              A production-ready Next.js, NestJS &amp; PostgreSQL platform powering multi-brand storefronts, validated enquiry registers, WCAG 2.2 AA accessibility, and technical SEO migrations.
+              Next Generation Property Management
             </p>
 
             <form action="/tenant/demo/properties" method="get" className="p-2 rounded-xl bg-white/10 border border-white/15 backdrop-blur-md shadow-2xl flex flex-col sm:flex-row gap-2 max-w-2xl">
