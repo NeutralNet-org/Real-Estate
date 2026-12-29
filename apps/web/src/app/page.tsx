@@ -43,11 +43,11 @@ export default function HomePage() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/15 bg-white/5 text-xs font-semibold text-blue-300">
               <Globe2 className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Multi-Country Platform · EN/ العربية (RTL)</span>
+              <span>Apex Homes. Dubai & UAE · EN/ العربية (RTL)</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white">
-              Multi-Country Real Estate &amp;{' '}
+              Next Gen Real Estate MGT &amp;{' '}
               <span className="bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
                 Content Operations.
               </span>
